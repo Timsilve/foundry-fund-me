@@ -104,7 +104,7 @@ Deploy to local zkSync node
 make deploy-zk
 This will deploy a mock price feed and a fund me contract to the zkSync node.
 
-Deployment to a testnet or mainnet
+Deployment to a testnet or mainnet.
 Setup environment variables
 You'll want to set your SEPOLIA_RPC_URL and PRIVATE_KEY as environment variables. You can add them to a .env file, similar to what you see in .env.example.
 
